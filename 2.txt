@@ -1,1 +1,2 @@
 New info for file 2
+New commit
